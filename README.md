@@ -1,5 +1,7 @@
-# Please note that this was patched by AI, I am not liable for if anything breaks or does not work properly. Use at your own risk.#
-
+#
+# Please note that this was patched by AI, I am not liable for if anything breaks or does not work properly. Use at your own risk.
+#
+#
 # W2K for macOS
 
 Unofficial compatibility patch and Blackbox Mac Companion 1.3 for [W2K by videogamesm12](https://github.com/VideoGameSmash12/W2K). This project is independent of the original author, Mojang and Microsoft.
